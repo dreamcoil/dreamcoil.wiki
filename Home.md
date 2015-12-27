@@ -69,3 +69,7 @@ class Dashboard extends Phase
 
 }
 ```
+
+## Updating
+
+Dreamcoil is based on git submodules. If you want to get more information about this method go [here](http://www.git-scm.com/book/en/v2/Git-Tools-Submodules).
