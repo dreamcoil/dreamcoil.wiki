@@ -2,6 +2,29 @@
 
 Dreamcoil is a lightweight PhP framework build for web applications.
 
+## Installing
+
+Your web directory should point to __public/index.php__.
+
+Dreamcoil requires an Apache2 webserver. 
+```conf
+<IfModule mod_rewrite.c>
+    <IfModule mod_negotiation.c>
+        Options -MultiViews
+    </IfModule>
+
+    RewriteEngine On
+
+    # Redirect Trailing Slashes...
+    RewriteRule ^(.*)/$ /$1 [L,R=301]
+
+    # Handle Front Controller...
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteRule ^ index.php [L]
+</IfModule>
+```
+
 ## Simple routing 
 ```php
 $route = new \Dreamcoil\View();

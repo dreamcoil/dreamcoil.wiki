@@ -25,4 +25,6 @@ if($route->group('profile'))
     if($route->is('edit')) echo 'edit';
 
 }
-```php
+```
+
+
