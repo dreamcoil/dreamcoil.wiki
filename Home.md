@@ -4,7 +4,7 @@ Dreamcoil is a lightweight PhP framework build for web applications.
 
 ## Installing
 
-Your web directory should point to __public/index.php__.
+Your web directory should point to __[public/index.php](https://github.com/dreamcoil/dreamcoil/blob/master/public/index.php)__.
 
 Dreamcoil requires an Apache2 webserver. 
 ```conf
