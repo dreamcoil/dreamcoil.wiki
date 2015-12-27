@@ -73,3 +73,6 @@ class Dashboard extends Phase
 ## Updating
 
 Dreamcoil is based on git submodules. If you want to get more information about this method go [here](http://www.git-scm.com/book/en/v2/Git-Tools-Submodules).
+
+So you can update the framework with pulling the newest commits. 
+Use `git submodule foreach git pull origin master` for getting the newest version of Dreamcoil. If you want to have a look at the framework go [ahead](https://github.com/dreamcoil/framework).
