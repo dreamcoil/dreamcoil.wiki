@@ -25,7 +25,9 @@ Dreamcoil requires an Apache2 webserver and a `.htaccess` file, which looks like
 </IfModule>
 ```
 
-You can test your setup by visiting `http://PATH-TO-INSTALLATION`
+You can test your setup by visiting `http://PATH-TO-INSTALLATION/hello`. The welcome site should welcome you to Dreamcoil.
+
+![Welcome Page](https://raw.githubusercontent.com/dreamcoil/dreamcoil/master/hello.JPG)
 
 ## Simple routing 
 ```php
