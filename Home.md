@@ -1,6 +1,6 @@
 # Welcome to the Dreamcoil wiki!
 
-Dreamcoil is a lightweight PhP framework build for web applications.
+Dreamcoil — A simple PhP Framework for all the smooth people on the blue planet.
 
 ## Installing
 
