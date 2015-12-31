@@ -6,6 +6,8 @@ Dreamcoil — A simple PhP Framework for all the smooth people on the blue plane
 
 Your web directory should point to __[public/index.php](https://github.com/dreamcoil/dreamcoil/blob/master/public/index.php)__ (__absolute__). However Dreamcoil can also be called __relative__, so you can install dreamcoil in a sub directory of your web directory. Something like: `http://sub-directory/dreamcoil/public/`. The *__absolute__* method is recommend for production and live enviroments.
 
+Run `git submodule init` and `git submodule update` to install the latest Version of the Framework.
+
 Dreamcoil requires an Apache2 webserver and a `.htaccess` file, which looks like this:
 ```conf
 <IfModule mod_rewrite.c>
