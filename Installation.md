@@ -4,6 +4,8 @@ Your web directory should point to __[public/index.php](https://github.com/dream
 
 Run `git submodule init` and `git submodule update` to install the latest Version of the Framework.
 
+The next step is to load all composer packages with `composer init` and then `composer update`
+
 Dreamcoil requires an Apache2 webserver and a `.htaccess` file, which looks like this:
 ```conf
 <IfModule mod_rewrite.c>
