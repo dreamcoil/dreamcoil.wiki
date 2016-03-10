@@ -1,4 +1,5 @@
-# Better Sidebar
+# Navigation
 
-## Structure
-* [asads](http://xolf.info)
+## First use
+* [Installation](https://github.com/dreamcoil/dreamcoil/wiki/Installation)
+* [Routing](https://github.com/dreamcoil/dreamcoil/wiki/Routing)
