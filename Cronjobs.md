@@ -1,5 +1,3 @@
-# Cronjob
-
 Dreamcoil gives you the option to run your own Cronjob system.
 
 For this you just need to use the `Cron` class.
