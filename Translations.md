@@ -5,3 +5,30 @@ So if no specific language is provided, Dreamcoil will use the translation from 
 All translation files return an array, with the translations. The file name is used for the namespace.
 
 ## Usage
+```php
+$trans = new Translate();
+
+// Hello
+echo $trans->get('main.hello');
+
+// Static example:
+// Hello
+echo \Dreamcoil::__('main.hello');
+
+// Placeholder example:
+// Dreamcoil reached 2134 downloads
+echo $trans->get('main.downloads', ['downloads' => 2134]);
+```
+
+***
+
+#### `/files/Translations/en/main.php`
+```php
+return [
+    'hello' => 'Welcome to Dreamcoil!',
+    'downloaded' => 'Dreamcoil reached %downloads% downloads'
+]
+```
+
+## Cache
+All translate keys, got stored. So Dreamcoil looks for a file once, saves all the translation keys to memory.
