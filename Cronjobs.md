@@ -32,11 +32,11 @@ For the time the following structure were used.
 
 ## Structure
 
-`* * * * *`: Runs every minute
+`* * * * *` Runs every minute
 
-`*/5 * * * *`: Runs every 5 minutes
+`*/5 * * * *` Runs every 5 minutes
 
-`30 12 */4 * *`: Runs every 4 day of month on 12:30
+`30 12 */4 * *` Runs every 4 day of month on 12:30
 
 ## `addJob(array $job)`
 
