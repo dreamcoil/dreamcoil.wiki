@@ -30,6 +30,14 @@ For the time the following structure were used.
 +------------------------- min (0 - 59)
 ```
 
+## Structure
+
+`* * * * *`: Runs every minute
+
+`*/5 * * * *`: Runs every 5 minutes
+
+`30 12 */4 * *`: Runs every 4 day of month on 12:30
+
 ## `addJob(array $job)`
 
 You add a job to the Cronjob system.
