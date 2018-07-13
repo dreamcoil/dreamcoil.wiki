@@ -18,6 +18,11 @@ echo \Dreamcoil::__('main.hello');
 // Placeholder example:
 // Dreamcoil reached 2134 downloads
 echo $trans->get('main.downloads', ['downloads' => 2134]);
+
+// Disable HTML-Escaping
+echo $trans->get('main.escape'); // &Ouml; - &auml;
+define("DISABLE_DREAMCOIL_TRANSLATE_HTML_ESCAPE", true);
+echo $trans->get('main.escape'); // Ö - ä
 ```
 
 ***
@@ -26,7 +31,8 @@ echo $trans->get('main.downloads', ['downloads' => 2134]);
 ```php
 return [
     'hello' => 'Welcome to Dreamcoil!',
-    'downloads' => 'Dreamcoil reached %downloads% downloads'
+    'downloads' => 'Dreamcoil reached %downloads% downloads',
+    'escape' => 'Ö - ä'
 ]
 ```
 
