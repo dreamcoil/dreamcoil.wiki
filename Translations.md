@@ -26,7 +26,7 @@ echo $trans->get('main.downloads', ['downloads' => 2134]);
 ```php
 return [
     'hello' => 'Welcome to Dreamcoil!',
-    'downloaded' => 'Dreamcoil reached %downloads% downloads'
+    'downloads' => 'Dreamcoil reached %downloads% downloads'
 ]
 ```
 
